@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\berka\\Desktop\\Berkay\\Ders\\Proje\\\u0130leri Web tasar\u0131m\u0131 projesi\\C#\\Web_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89D61483-AD9A-11A8-FE15-E65C777293E0}|Web API.csproj|c:\\users\\berka\\desktop\\berkay\\ders\\proje\\\u0130leri web tasar\u0131m\u0131 projesi\\c#\\web_api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89D61483-AD9A-11A8-FE15-E65C777293E0}|Web API.csproj|solutionrelative:controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\berka\\Desktop\\Berkay\\Ders\\Proje\\\u0130leri Web tasar\u0131m\u0131 projesi\\C#\\Web_API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\berka\\Desktop\\Berkay\\Ders\\Proje\\\u0130leri Web tasar\u0131m\u0131 projesi\\C#\\Web_API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T06:22:49.278Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+
+POST https://localhost:7261/api/Categories
+Content-Type: application/json
+
+{
+  "name": "Başlangıçlar",
+  "description": "Yemeğe başlamadan önce sunulan lezzetli atıştırmalıklar."
+}
+
+GET https://localhost:7261/api/Categories
